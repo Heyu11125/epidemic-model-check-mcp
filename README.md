@@ -14,6 +14,16 @@
 
 ![合成数据趋势变化](examples/comparison-zh.png)
 
+**早期数据：SEIR 预测与参数可靠性**
+
+![SEIR 早期数据的预测与参数可靠性](examples/reliability/early/summary.png)
+
+**趋势变化：SIR 预测与参数可靠性**
+
+![趋势变化下 SIR 的预测与参数可靠性](examples/reliability/shift/summary.png)
+
+两图展示留出期检验、训练残差、误差对照和参数变化，便于比较不同条件下的预测表现。
+
 ## 选择评估入口
 
 | 要回答的问题 | MCP 工具 | 输入 |
