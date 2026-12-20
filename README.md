@@ -1,4 +1,4 @@
-# SIR Check MCP 0.3
+# Epidemic Model Check MCP 0.3
 
 **传染病模型可靠性评估。** 分别检查预测是否优于基线、预测区间是否覆盖观测、参数是否有替代解释，以及模型在不同时段的表现。
 
@@ -152,7 +152,7 @@ uv run --locked python sir_check.py examples/shift.csv --population 10000 --hold
   "mcpServers": {
     "sir-check": {
       "command": "uv",
-      "args": ["--directory", "D:/projects/sir-check-mcp", "run", "--locked", "python", "server.py"]
+      "args": ["--directory", "D:/projects/epidemic-model-check-mcp", "run", "--locked", "python", "server.py"]
     }
   }
 }
