@@ -202,4 +202,4 @@ uv run --locked python sir_check.py examples/shift.csv --population 10000 --hold
 | [make_examples.py](make_examples.py) 和 [repeat.py](repeat.py) | 再生成示例与重复实验 |
 | [test_sir.py](test_sir.py) | 验证数值、异常输入和实际 MCP 调用 |
 
-开源许可证尚未选定。
+本项目采用 [MIT 许可证](LICENSE)。
