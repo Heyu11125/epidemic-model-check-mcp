@@ -8,6 +8,12 @@
 
 在美国 2024–25 流感季的全国汇总样例中，提前 3 周的集成预测相对基线平均 WIS 改善 38.8%，但 95% 区间只覆盖 20/27 个观测。落在区间外的 7 个观测均高于上限。这里按原始计数独立评分，范围和方法与 CDC 官方报告不同。
 
+## 实验结果示例
+
+**合成数据：趋势变化对 SIR 预测的影响**
+
+![合成数据趋势变化](examples/comparison-zh.png)
+
 ## 选择评估入口
 
 | 要回答的问题 | MCP 工具 | 输入 |
@@ -186,4 +192,4 @@ uv run --locked python sir_check.py examples/shift.csv --population 10000 --hold
 | [make_examples.py](make_examples.py) 和 [repeat.py](repeat.py) | 再生成示例与重复实验 |
 | [test_sir.py](test_sir.py) | 验证数值、异常输入和实际 MCP 调用 |
 
-本地预览版，尚未发布或选定开源许可证。
+开源许可证尚未选定。
