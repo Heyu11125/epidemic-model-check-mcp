@@ -4,9 +4,19 @@
 
 [打开离线中文报告](examples/reliability/report.html) · [评估方法与输入格式](AUDIT.md) · [数据来源](examples/FLUSIGHT.md) · [测试记录](TESTS.md)
 
-![提前三周的美国流感住院人数预测与观测](examples/reliability/flu/summary.png)
+![SEIR 合成实验中，观察期从 30 天延长至 50 天，峰值日期绝对误差中位数从 4 天降至 1 天](examples/peak-study/peak-study-zh.png)
 
-在美国 2024–25 流感季的全国汇总样例中，提前 3 周的集成预测相对基线平均 WIS 改善 38.8%，但 95% 区间只覆盖 20/27 个观测。落在区间外的 7 个观测均高于上限。这里按原始计数独立评分，范围和方法与 CDC 官方报告不同。
+对同一条 SEIR 合成曲线加入 100 组观测噪声，分别用前 30、40、50 天的数据拟合。峰值日期的绝对误差中位数依次为 **4 天、2 天、1 天**。观察越久，距离峰值也越近。这个结果仅适用于该模拟场景。
+
+![美国 50 州流感住院预测相对基线的加权区间得分降幅及不同预测时距的分布](examples/atlas/states-zh.png)
+
+合并 2023–24 和 2024–25 两个流感季的 **8,544 组配对预测**，集成预测在 50 个州的平均加权区间得分（WIS）均低于基线，各州降幅的中位数为 **31.2%**。逐次比较时，集成预测在 80.1% 的配对中胜出。
+
+![提前一周的美国全国流感住院预测与实际观测，两个流感季的住院峰值均高于 95% 预测区间上限](examples/atlas/peaks-zh.png)
+
+单独看提前 1 周的全国预测，两个流感季的 95% 预测区间分别覆盖了 30 周中的 28 周和 27 周中的 21 周。**两季的住院峰值都高于预测区间上限**，说明平均得分更好仍可能低估高峰。
+
+历史预测来自 [CDC FluSight 归档](https://github.com/cdcepi/FluSight-forecast-hub/tree/6218ff52b7a0cb607d20fdc3ec0f04eb7c6df98b)，由 [FluSight-ensemble 和 FluSight-baseline 团队](examples/FLUSIGHT.md#署名与许可)按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。本项目按原始住院人数独立配对、评分和制图，统计口径与 CDC 官方评估不同。
 
 ## 实验结果示例
 
